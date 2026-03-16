@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Kotak Surat Untuk Kamu</title>
+
+<style>
+
+body{
+    font-family: Arial;
+    text-align:center;
+    background:#ffe6f0;
+}
+
+h1{
+    margin-top:40px;
+}
+
+button{
+    padding:12px 20px;
+    margin:10px;
+    font-size:16px;
+    border:none;
+    border-radius:8px;
+    background:#ff6699;
+    color:white;
+    cursor:pointer;
+}
+
+#pesan{
+    margin-top:30px;
+    padding:20px;
+    width:300px;
+    margin-left:auto;
+    margin-right:auto;
+    background:white;
+    border-radius:10px;
+}
+
+</style>
+</head>
+
+<body>
+
+<h1>💌 Kotak Surat Untuk Kamu</h1>
+
+<button onclick="surat1()">Surat 1</button>
+<button onclick="surat2()">Surat 2</button>
+<button onclick="surat3()">Surat 3</button>
+
+<div id="pesan">Klik salah satu surat untuk membaca pesan.</div>
+
+<script>
+
+function surat1(){
+document.getElementById("pesan").innerText =
+"Semangat teruss yaa buat kamuuu ❤️";
+}
+
+function surat2(){
+document.getElementById("pesan").innerText =
+"Kalau suatu hari kamu merasa sedih, ingat saja bahwa ada seseorang di sini yang selalu peduli sama kamu.";
+}
+
+function surat3(){
+document.getElementById("pesan").innerText =
+"Senyum terus yaaa meskipun berat dan ga gampang buat kamu yang cantik dan lucu 😊";
+}
+
+</script>
+
+</body>
+</html>
